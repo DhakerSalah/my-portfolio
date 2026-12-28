@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dhaker SALAH | Software Engineer</title>
+    <meta
+      name="description"
+      content="Dhaker SALAH, software engineer, full stack and mobile developer in Tunis. Available for freelancing."
+    />
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Poppins:wght@400;600;700&family=Comfortaa:wght@500;700&family=JetBrains+Mono:wght@400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+  <body>
+    <div class="progress-bar" id="progress"></div>
+    <div class="glow" id="glow" aria-hidden="true"></div>
+
+    <header class="nav" id="nav">
+      <a href="#home" class="logo"><span>D</span>haker</a>
+      <button
+        class="menu-btn"
+        id="menuBtn"
+        aria-label="Open menu"
+        aria-expanded="false"
+      >
+        <i></i><i></i><i></i>
+      </button>
+      <nav id="menu">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button
+        class="theme-btn"
+        id="themeBtn"
+        aria-label="Switch light or dark theme"
+      >
+        ◐
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <canvas id="particles" aria-hidden="true"></canvas>
+        <div class="hero-content">
+          <p class="kicker">Hi, I am</p>
+          <h1>Dhaker <span class="grad">SALAH</span></h1>
+          <p class="role">
+            I'm a <span id="typed">Software engineer.</span
+            ><span class="caret"></span>
+          </p>
+          <p class="lead">
+            I build web and mobile applications, from the database to the
+            screen.
+          </p>
+          <div class="actions">
+            <a class="btn primary magnetic" href="#projects">See my work</a>
+            <a
+              class="btn magnetic"
+              href="assets/cv/CV-DHAKER_SALAH.pdf"
+              target="_blank"
+              rel="noopener"
+              >Curriculum vitae</a
+            >
+          </div>
+          <p class="badge">
+            <span class="dot"></span>Available for freelancing
+          </p>
+        </div>
+        <a class="scroll-hint" href="#about" aria-label="Scroll to About">↓</a>
+      </section>
+
+      <section id="about">
+        <h2 class="title reveal">About me</h2>
+        <div class="about-grid">
+          <div class="photo tilt reveal">
+            <img
+              src="assets/img/profile.jpg"
+              alt="Dhaker SALAH"
+              onerror="
+                this.onerror = null;
+                this.src = 'assets/img/profile.svg';
+              "
+            />
+          </div>
+          <div class="reveal">
+            <p>
+              Achieving the career of your dreams is not impossible when you
+              know where to start. I am a computer engineer specializing in
+              software engineering, with three years of experience.
+            </p>
+            <p>
+              My training and professional experience have allowed me to develop
+              critical thinking and to acquire the tools needed for analysis and
+              diagnosis. My background shows my autonomy and adaptability, and I
+              am driven by a strong curiosity to learn.
+            </p>
+            <ul class="facts">
+              <li><b>Location</b> Tunis, Tunisia</li>
+              <li>
+                <b>Email</b>
+                <a href="mailto:dhakersalah15@gmail.com"
+                  >dhakersalah15@gmail.com</a
+                >
+              </li>
+              <li>
+                <b>WhatsApp</b>
+                <a
+                  href="https://wa.me/21655635707"
+                  target="_blank"
+                  rel="noopener"
+                  >+216 55 635 707</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="stats" id="stats"></div>
+
+        <div class="terminal reveal">
+          <div class="term-head">
+            <i></i><i></i><i></i><span>Ask my terminal</span>
+          </div>
+          <div class="term-body" id="termOut" aria-live="polite"></div>
+          <form id="termForm">
+            <label for="termInput">$</label>
+            <input
+              id="termInput"
+              autocomplete="off"
+              spellcheck="false"
+              placeholder="type help and press Enter"
+            />
+          </form>
+          <div class="term-chips" id="termChips"></div>
+        </div>
+      </section>
+
+      <section id="experience">
+        <h2 class="title reveal">Professional experience</h2>
+        <div class="timeline" id="experienceList"></div>
+        <h3 class="subtitle reveal" id="internships">Internships</h3>
+        <div class="timeline" id="internshipList"></div>
+      </section>
+
+      <section id="projects">
+        <h2 class="title reveal">Projects</h2>
+        <p class="hint reveal">
+          Filter by type, then click a card for details.
+        </p>
+        <div class="chips reveal" id="filters"></div>
+        <div class="cards" id="projectList"></div>
+      </section>
+
+      <section id="skills">
+        <h2 class="title reveal">Skills</h2>
+        <div class="chips reveal" id="skillTabs" role="tablist"></div>
+        <div class="tags" id="skillList"></div>
+        <h3 class="subtitle reveal">Software and tools</h3>
+        <div class="marquee reveal">
+          <div class="track" id="toolTrack"></div>
+        </div>
+        <h3 class="subtitle reveal">Strengths</h3>
+        <div class="tags" id="strengthList"></div>
+      </section>
+
+      <section id="education">
+        <h2 class="title reveal">Education</h2>
+        <div class="cards two" id="educationList"></div>
+      </section>
+
+      <section id="certificates">
+        <h2 class="title reveal">Certificates</h2>
+        <div class="cards" id="certificateList"></div>
+      </section>
+
+      <section id="blog">
+        <h2 class="title reveal">My blog</h2>
+        <div class="cards" id="blogList"></div>
+      </section>
+
+      <section class="hire reveal" id="freelance">
+        <h2>I'm <span class="grad">available</span> for freelancing</h2>
+        <p>
+          I'll help you create a well-structured, scalable web application
+          that's right for you. Let's get to work on your project.
+        </p>
+        <a class="btn primary magnetic" href="#contact">Start a project</a>
+      </section>
+
+      <section id="contact">
+        <h2 class="title reveal">Contact me</h2>
+        <div class="contact-grid">
+          <div class="contact-links reveal">
+            <button
+              type="button"
+              class="card copy"
+              data-copy="dhakersalah15@gmail.com"
+            >
+              <b>Email</b><span>dhakersalah15@gmail.com</span
+              ><small>Click to copy</small>
+            </button>
+            <a
+              class="card"
+              href="https://wa.me/21655635707"
+              target="_blank"
+              rel="noopener"
+              ><b>WhatsApp</b><span>+216 55 635 707</span></a
+            >
+            <a
+              class="card"
+              href="https://www.linkedin.com/in/dhakersalah"
+              target="_blank"
+              rel="noopener"
+              ><b>LinkedIn</b><span>in/dhakersalah</span></a
+            >
+            <a
+              class="card"
+              href="https://www.github.com/DhakerSalah"
+              target="_blank"
+              rel="noopener"
+              ><b>GitHub</b><span>DhakerSalah</span></a
+            >
+          </div>
+          <form class="card form reveal" id="contactForm">
+            <label>Your name<input name="name" required /></label>
+            <label
+              >Your email<input name="email" type="email" required
+            /></label>
+            <label>Subject<input name="subject" required /></label>
+            <label
+              >Message<textarea name="message" rows="5" required></textarea>
+            </label>
+            <button class="btn primary" type="submit">Send message</button>
+            <p id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        <a
+          href="https://www.facebook.com/mystirio1"
+          target="_blank"
+          rel="noopener"
+          >Facebook</a
+        >
+        ·
+        <a
+          href="https://www.linkedin.com/in/dhakersalah"
+          target="_blank"
+          rel="noopener"
+          >LinkedIn</a
+        >
+        ·
+        <a href="mailto:dhakersalah15@gmail.com">Email</a>
+      </p>
+      <p>© <span id="year"></span> Dhaker SALAH. All rights reserved.</p>
+    </footer>
+
+    <button class="top-btn" id="topBtn" aria-label="Back to top">↑</button>
+    <div class="toast" id="toast" role="status"></div>
+
+    <dialog id="modal">
+      <button class="close" id="modalClose" aria-label="Close">×</button>
+      <h3 id="modalTitle"></h3>
+      <p class="meta" id="modalMeta"></p>
+      <div id="modalPoints"></div>
+      <div class="tags small" id="modalTech"></div>
+    </dialog>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
